@@ -1,0 +1,16 @@
+{
+  "name": "supplysynk",
+  "displayName": "SupplySynk",
+  "version": "1.0.0",
+  "description": "Run your shop from Claude: see what's running low, plan this week's order, check margins, use stock before it expires and draft posts. Uses your SupplySynk account, and big changes wait for your approval.",
+  "author": { "name": "SupplySynk", "email": "support@supplysynk.com", "url": "https://www.supplysynk.com" },
+  "homepage": "https://www.supplysynk.com",
+  "repository": "https://github.com/zendizmo/supplysynk-mcp",
+  "license": "MIT",
+  "keywords": ["inventory", "purchasing", "suppliers", "recipes", "small business", "retail", "bakery"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.supplysynk.com/docs/ai-assistants",
+  "supportUrl": "https://www.supplysynk.com/contact",
+  "privacyPolicyUrl": "https://www.supplysynk.com/policy",
+  "termsOfServiceUrl": "https://www.supplysynk.com/terms"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "supplysynk",
+  "owner": { "name": "SupplySynk", "email": "support@supplysynk.com" },
+  "description": "The SupplySynk plugin for Claude: run your shop's stock, orders and suppliers from a conversation.",
+  "plugins": [
+    {
+      "name": "supplysynk",
+      "source": "./plugins/supplysynk",
+      "description": "See what's low, plan orders, check margins and draft posts for your shop, with your approval on big changes.",
+      "category": "business"
+    }
+  ]
+}
